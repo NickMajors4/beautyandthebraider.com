@@ -8,9 +8,10 @@ function Header () {
         <span>Beauty</span>
         <span>And The</span>
         <span>Braider</span>
-      </h1>
-      
+      </h1>   
     </div>
   )
 }
+
+
 export default Header

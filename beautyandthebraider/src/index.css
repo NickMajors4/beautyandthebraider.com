@@ -1,6 +1,17 @@
 body {
   margin: 0;
-  background-color: hsl(248, 78%, 17%);
+  background-color: #130a4d;
   height: 100vh;
 }
 
+p {
+  margin: 0;
+}
+
+h1 {
+  margin: 0;
+}
+
+div {
+  margin: 0;
+}

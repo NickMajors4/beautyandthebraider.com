@@ -1,0 +1,61 @@
+.policy-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.policy-container a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.deposits-container  {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  align-items: center;
+
+  margin-top: 50px;
+
+  padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+
+  border: 2px solid #D4AF37;
+  border-radius: 6px;
+  
+  box-shadow: 0px 0px 10px #D4AF37;
+}
+
+.deposits-header {
+  /*font-family: "Cormorant Garamond", serif;*/
+  font-family: "Cinzel Decorative", serif;
+  font-size: 2.9rem;
+  color: #e8c878;
+  margin-bottom: 3px;
+}
+.deposits-info{
+  color:#F8F0DF;
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  font-size: 19px;
+}
+
+.deposits-info > span{
+  display: block;
+  margin-bottom: 5px;
+}
+
+.deposits-info .cash-app-tag {
+  display: inline;
+  margin-left: 5px;
+}
+
+.deposits-info .deposit-warning {
+  text-decoration: underline double;
+  text-underline-offset: 6px;
+}
+
+
+
+

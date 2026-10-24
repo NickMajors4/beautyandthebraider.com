@@ -1,36 +1,37 @@
 .header-name {
   font-family: "Lobster", sans-serif;
-  color: hsl(47, 100%, 63%);
+  color: hsl(46, 65%, 67%);
+  /*color: hsl(47, 100%, 63%);*/
   font-size: 4rem;
   font-weight: 500;
   font-style: italic;
+  margin: 0;
+  line-height:0.8;
+  text-shadow: 2px 1px 3px;
 }
+
 
 .header-container {
   display: flex;
+  align-items: center;
   justify-content: center;
   margin-top: 15px;
   position: relative;
 }
 
-h1 {
-  margin: 0;
-  line-height:0.8;
+.header-name span {
+  display: block;
 }
 
-span {
-  display: block;
-  
-}
-span:nth-child(1) {
+.header-name span:nth-child(1) {
   margin-right: 300px;
 
 }
-span:nth-child(2) 
+.header-name span:nth-child(2)
 {
   margin-left: 135px;
   word-spacing: -5px;
 }
-span:nth-child(3) {
+.header-name span:nth-child(3) {
   margin-left: 250px;
 }

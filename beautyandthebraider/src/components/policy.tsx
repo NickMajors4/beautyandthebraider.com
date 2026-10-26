@@ -1,5 +1,5 @@
 import './policy.css'
-
+import instagramLogo from '../assets/iglogo.png'
 function Policy () {
   return (
     <div className='policy-container'>
@@ -30,6 +30,34 @@ function Policy () {
         
       </div>
 
+      <div className="secondary-rules-grid">
+        <div className="contact-info-container">
+          <div className="contact-info-header">
+            CONTACT INFO
+          </div>
+          <div className="contact-info">
+            <div className="ig-tag">
+              <img src={instagramLogo} className='ig-logo' />
+              <p className='ig-name'>BEAUTYANDTHEBRAIDER</p>
+            </div>
+            <p className='phone-num'>
+              Phone number: 470-317-6925
+            </p>
+            <p>
+              Feel free to text this number with questions and concerns!
+            </p>
+          </div>
+        </div>
+
+        <div className='guests-container'>
+          <div className='guests-header'>
+            Guests Rules
+          </div>
+          <p className='guests-info'>
+            There is no bringing extra guests under any circumstances!! 
+          </p>
+        </div>
+      </div>
       
     </div>
   )

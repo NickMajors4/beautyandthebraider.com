@@ -1,6 +1,7 @@
 .policy-container {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
 }
 
 .policy-container a {
@@ -28,12 +29,12 @@
 }
 
 .deposits-header {
-  /*font-family: "Cormorant Garamond", serif;*/
   font-family: "Cinzel Decorative", serif;
   font-size: 2.9rem;
   color: #e8c878;
   margin-bottom: 3px;
 }
+ 
 .deposits-info{
   color:#F8F0DF;
   font-family: "Montserrat", sans-serif;
@@ -56,6 +57,101 @@
   text-underline-offset: 6px;
 }
 
+
+
+.contact-info-container  {
+  
+  /*padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  */
+  border: 2px solid #8B6BB3;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #8B6BB3;
+}
+
+.contact-info-header {
+  text-align: center;
+  font-size: 2rem;
+  color:#e8c878;
+  font-family: "Cinzel Decorative", serif;
+}
+
+.contact-info {
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+
+}
+
+.contact-info > p {
+  color: #F8F0DF;
+  font-size: 18px;
+}
+
+.ig-tag {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ig-logo {
+  height: 50px;
+  width:55px;
+}
+
+.ig-name {
+  font-size: 20px;
+  color: #F8F0DF;
+  cursor: pointer;
+  transition: 0.2s;
+  font-style: italic;
+}
+
+.ig-name:hover {
+  color: #7A263B;
+  text-shadow: 1px 0 12px black;
+  text-decoration: underline;
+}
+
+.ig-name:active {
+  color: hsl(345, 53%, 36%);
+  text-shadow: 1px 0 12px white;
+}
+
+.guests-container  {
+  display: flex;
+  flex-direction: column;
+  
+  /*padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  */
+  border: 2px solid #8B6BB3;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #8B6BB3;
+  text-align: center;
+}
+.guests-header {
+  font-size: 2rem;
+  color:#e8c878;
+  font-family: "Cinzel Decorative", serif;
+}
+
+.guests-info {
+  font-family: "Montserrat", sans-serif;
+  color: #F8F0DF;
+}
+
+.secondary-rules-grid {
+  display:grid;
+  grid-template-columns:500px 500px;
+  width: 100%;
+  justify-content: center;
+  margin-top: 100px;
+  gap: 200px;
+}
 
 
 

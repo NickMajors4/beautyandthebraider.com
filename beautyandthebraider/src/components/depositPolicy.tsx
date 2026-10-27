@@ -1,6 +1,6 @@
-import './policy.css'
+import './depositPolicy.css'
 import instagramLogo from '../assets/iglogo.png'
-function Policy () {
+function DepositPolicy () {
   return (
     <div className='policy-container'>
       <div className='deposits-container'>
@@ -63,4 +63,4 @@ function Policy () {
   )
 }
 
-export default Policy
+export default DepositPolicy

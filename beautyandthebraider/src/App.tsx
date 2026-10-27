@@ -1,11 +1,13 @@
 import Header from "./components/header"
-import Policy from "./components/policy"
+import DepositPolicy from "./components/depositPolicy"
+import BookingPolicy from "./components/bookingPolicy"
 
 function App () {
   return(
     <>
       <Header />
-      <Policy />
+      <DepositPolicy />
+      <BookingPolicy />
     </>
   )
 }

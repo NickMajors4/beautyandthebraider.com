@@ -1,11 +1,12 @@
 import './bookingPolicy.css'
 function BookingPolicy () {
   return (
-    <div className='booking-policy-conatiner'>
-
+    <div className='booking-policy-container'>
+      
       <div className = 'booking-header'>
-        Booking Policies
+        BOOKING POLICIES
       </div>
+     
       <div className = 'upper-booking-grid'>
         <div className='payment-container'>
           <div className='payment-header'>
@@ -39,8 +40,8 @@ function BookingPolicy () {
             If a reschedule is needed, please reschedule 48 hours in advance.
           </div>
         </div>
-        <div className='whenBooking-container'>
-          <div className='whenBooking-header'>
+        <div className='when-booking-container'>
+          <div className='when-booking-header'>
             WHEN BOOKING
           </div>
           <div className='when-booking-info'>
@@ -74,6 +75,7 @@ function BookingPolicy () {
             </p>
           </div>
         </div>
+        
       </div>
     </div>
   )

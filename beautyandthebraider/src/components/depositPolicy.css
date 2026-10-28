@@ -10,11 +10,7 @@
 }
 
 .deposits-container  {
-  display: flex;
-  flex-direction: column;
   align-self: center;
-  align-items: center;
-
   margin-top: 50px;
 
   padding-bottom: 50px;
@@ -24,7 +20,6 @@
 
   border: 2px solid #D4AF37;
   border-radius: 6px;
-  
   box-shadow: 0px 0px 10px #D4AF37;
 }
 
@@ -33,6 +28,7 @@
   font-size: 2.9rem;
   color: #e8c878;
   margin-bottom: 3px;
+  text-align: center;
 }
  
 .deposits-info{
@@ -81,7 +77,6 @@
 .contact-info {
   text-align: center;
   font-family: "Montserrat", sans-serif;
-
 }
 
 .contact-info > p {
@@ -94,6 +89,8 @@
   align-items: center;
   justify-content: center;
 }
+
+
 
 .ig-logo {
   height: 50px;
@@ -120,9 +117,6 @@
 }
 
 .guests-container  {
-  display: flex;
-  flex-direction: column;
-  
   /*padding-bottom: 50px;
   padding-top: 20px;
   padding-left: 40px;
@@ -151,8 +145,10 @@
   width: 100%;
   justify-content: center;
   margin-top: 100px;
-  gap: 200px;
+  gap: 100px;
 }
+
+
 
 
 

@@ -1,0 +1,170 @@
+.booking-policy-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.booking-header {
+  align-self: center;
+  text-align: center;
+  margin-top: 100px;
+
+  /*padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;*/
+
+  border: 2px solid #D4AF37;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #D4AF37;
+
+  font-family: "Cinzel Decorative", serif;
+  font-size: 2.9rem;
+  color: #e8c878;
+}
+
+.payment-container {
+  /*padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  */
+  border: 2px solid #8B6BB3;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #8B6BB3
+}
+
+.payment-header {
+  font-family: "Cinzel Decorative", serif;
+  text-align: center;
+  color: #e8c878;
+  font-size: 2rem;
+}
+
+.payment-info {
+  text-align: center;
+  color: #F8F0DF;
+  font-size: 18px;
+}
+
+.late-policy-container {
+  /*padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  */
+  border: 2px solid #8B6BB3;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #8B6BB3
+}
+
+.late-header {
+  font-family: "Cinzel Decorative", serif;
+  text-align: center;
+  color: #e8c878;
+  font-size: 2rem;
+}
+
+.late-info {
+  text-align: center;
+  color: #F8F0DF;
+  font-size: 18px;
+}
+
+.reschedule-policy-container {
+  /*padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  */
+  border: 2px solid #8B6BB3;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #8B6BB3
+}
+
+.reschedule-header {
+  font-family: "Cinzel Decorative", serif;
+  text-align: center;
+  color: #e8c878;
+  font-size: 2rem;
+}
+
+.reschedule-info {
+  text-align: center;
+  color: #F8F0DF;
+  font-size: 18px;
+}
+
+.when-booking-container {
+  /*padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  */
+  border: 2px solid #8B6BB3;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #8B6BB3
+}
+
+.when-booking-header {
+  font-family: "Cinzel Decorative", serif;
+  text-align: center;
+  color: #e8c878;
+  font-size: 2rem;
+}
+
+.when-booking-info {
+  text-align: center;
+  color: #F8F0DF;
+  font-size: 18px;
+}
+
+.prep-container {
+  /*padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  */
+  border: 2px solid #8B6BB3;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #8B6BB3
+}
+
+.prep-header {
+  font-family: "Cinzel Decorative", serif;
+  text-align: center;
+  color: #e8c878;
+  font-size: 2rem;
+}
+
+.prep-info {
+  text-align: center;
+  color: #F8F0DF;
+  font-size: 18px;
+}
+
+.additional-info-container {
+  /*padding-bottom: 50px;
+  padding-top: 20px;
+  padding-left: 40px;
+  padding-right: 40px;
+  */
+  border: 2px solid #8B6BB3;
+  border-radius: 6px;
+  box-shadow: 0px 0px 10px #8B6BB3
+}
+
+.additional-header {
+  font-family: "Cinzel Decorative", serif;
+  text-align: center;
+  color: #e8c878;
+  font-size: 2rem;
+}
+
+.additional-info {
+  text-align: center;
+  color: #F8F0DF;
+  font-size: 18px;
+}
+
+

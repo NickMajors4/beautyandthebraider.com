@@ -8,7 +8,7 @@
   align-self: center;
   text-align: center;
   margin-top: 100px;
-
+  margin-bottom: 100px;
   /*padding-bottom: 50px;
   padding-top: 20px;
   padding-left: 40px;
@@ -22,6 +22,12 @@
   font-size: 2.9rem;
   color: #e8c878;
 }
+.upper-booking-grid {
+  display: grid;
+  grid-template-rows: 140px 140px 140px 140px;
+  gap: 30px;
+  align-self: center;
+}
 
 .payment-container {
   /*padding-bottom: 50px;
@@ -29,6 +35,7 @@
   padding-left: 40px;
   padding-right: 40px;
   */
+  transform: translateX(-200px);
   border: 2px solid #8B6BB3;
   border-radius: 6px;
   box-shadow: 0px 0px 10px #8B6BB3
@@ -53,9 +60,10 @@
   padding-left: 40px;
   padding-right: 40px;
   */
+  transform: translateX(200px);
   border: 2px solid #8B6BB3;
   border-radius: 6px;
-  box-shadow: 0px 0px 10px #8B6BB3
+  box-shadow: 0px 0px 10px #8B6BB3;
 }
 
 .late-header {
@@ -79,7 +87,8 @@
   */
   border: 2px solid #8B6BB3;
   border-radius: 6px;
-  box-shadow: 0px 0px 10px #8B6BB3
+  box-shadow: 0px 0px 10px #8B6BB3;
+  transform: translateX(-200px);
 }
 
 .reschedule-header {
@@ -103,7 +112,8 @@
   */
   border: 2px solid #8B6BB3;
   border-radius: 6px;
-  box-shadow: 0px 0px 10px #8B6BB3
+  box-shadow: 0px 0px 10px #8B6BB3;
+  transform: translateX(200px);
 }
 
 .when-booking-header {

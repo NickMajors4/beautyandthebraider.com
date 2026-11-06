@@ -9,11 +9,9 @@
   text-align: center;
   margin-top: 100px;
   margin-bottom: 100px;
-  /*padding-bottom: 50px;
+  width:820.50px;
   padding-top: 20px;
-  padding-left: 40px;
-  padding-right: 40px;*/
-
+  padding-bottom: 20px;
   border: 2px solid #D4AF37;
   border-radius: 6px;
   box-shadow: 0px 0px 10px #D4AF37;
@@ -23,106 +21,50 @@
   color: #e8c878;
 }
 
-
-.payment-container {
-  /*padding-bottom: 50px;
-  padding-top: 20px;
-  padding-left: 40px;
-  padding-right: 40px;
-  */
-  transform: translateX(-200px);
-  border: 2px solid #8B6BB3;
-  border-radius: 6px;
-  box-shadow: 0px 0px 10px #8B6BB3
-}
-
-.payment-header {
-  font-family: "Cinzel Decorative", serif;
-  text-align: center;
-  color: #e8c878;
-  font-size: 2rem;
-}
-
-.payment-info {
-  text-align: center;
-  color: #F8F0DF;
-  font-size: 18px;
-}
-
-.late-policy-container {
-  /*padding-bottom: 50px;
-  padding-top: 20px;
-  padding-left: 40px;
-  padding-right: 40px;
-  */
-  transform: translateX(200px);
-  border: 2px solid #8B6BB3;
-  border-radius: 6px;
-  box-shadow: 0px 0px 10px #8B6BB3;
-}
-
-.late-header {
-  font-family: "Cinzel Decorative", serif;
-  text-align: center;
-  color: #e8c878;
-  font-size: 2rem;
-}
-
-.late-info {
-  text-align: center;
-  color: #F8F0DF;
-  font-size: 18px;
-}
-
-.reschedule-policy-container {
-  /*padding-bottom: 50px;
-  padding-top: 20px;
-  padding-left: 40px;
-  padding-right: 40px;
-  */
-  border: 2px solid #8B6BB3;
-  border-radius: 6px;
-  box-shadow: 0px 0px 10px #8B6BB3;
-  transform: translateX(-200px);
-}
-
-.reschedule-header {
-  font-family: "Cinzel Decorative", serif;
-  text-align: center;
-  color: #e8c878;
-  font-size: 2rem;
-}
-
-.reschedule-info {
-  text-align: center;
-  color: #F8F0DF;
-  font-size: 18px;
-}
-
-.when-booking-container {
-  /*padding-bottom: 50px;
-  padding-top: 20px;
-  padding-left: 40px;
-  padding-right: 40px;
-  */
-  border: 2px solid #8B6BB3;
-  border-radius: 6px;
-  box-shadow: 0px 0px 10px #8B6BB3;
-  transform: translateX(200px);
-}
-
+.payment-header, 
+.late-header,
+.reschedule-header,
 .when-booking-header {
   font-family: "Cinzel Decorative", serif;
   text-align: center;
+  margin-bottom: 15px;
   color: #e8c878;
-  font-size: 2rem;
+  font-size: 2.9rem;
 }
 
+.payment-info, 
+.late-info, 
+.reschedule-info,
 .when-booking-info {
-  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.6rem;
   color: #F8F0DF;
-  font-size: 18px;
+  line-height: 34px;
+  text-align: center;
 }
+
+.payment-container, 
+.reschedule-policy-container {
+  /*transform: translateX(-100px);*/
+}
+
+.late-policy-container, 
+.when-booking-container {
+  /*transform: translateX(100px);*/
+}
+
+.payment-container,
+.late-policy-container,
+.reschedule-policy-container,
+.when-booking-container {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border: 2px solid #8B6BB3;
+  border-radius: 6px;
+  box-shadow: 0px 0px 7px #8B6BB3; 
+} 
 
 .prep-container {
   /*padding-bottom: 50px;
@@ -173,8 +115,8 @@
 }
 .upper-booking-grid {
   display: grid;
-  grid-template-rows: 140px 140px 140px 140px;
-  gap: 30px;
+  grid-template-rows: repeat(4,1fr);
+  gap:60px;
   align-self: center;
 }
 

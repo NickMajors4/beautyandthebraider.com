@@ -53,10 +53,10 @@ function BookingPolicy () {
       <div className='lower-booking-grid'>
         <div className='prep-container'>
           <div className='prep-header'>
-            HOW TO PREPARE FOR YOUR APPOINTMENT
+            PREP FOR APPOINTMENT
           </div>
           <div className='prep-info'>
-            Your hair must be washed, fully blow dried, and free of oils/products
+            Your hair must be washed, fully blow dried, and free of oils/products.
           </div>
         </div>
 
@@ -66,8 +66,8 @@ function BookingPolicy () {
           </div>
           <div className='additional-info'>
             <p>
-              Hair is provided in Colors: 1, 1b, 2, 4 and 30 <br />
-              Humain hair is used for all BOHO styles <br />
+              Hair is provided in Colors: 1, 1b, 2, 4 and 30. <br />
+              Humain hair is used for all BOHO styles. <br />
               <span className='hair-colors'>
                 If you would like any colors outside of the ones listed, you must bring it. <br />
                 There will be no price difference!!

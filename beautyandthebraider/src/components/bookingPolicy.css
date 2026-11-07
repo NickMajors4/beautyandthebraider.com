@@ -66,53 +66,45 @@
   box-shadow: 0px 0px 7px #8B6BB3; 
 } 
 
-.prep-container {
-  /*padding-bottom: 50px;
-  padding-top: 20px;
-  padding-left: 40px;
-  padding-right: 40px;
-  */
-  border: 2px solid #8B6BB3;
-  border-radius: 6px;
-  box-shadow: 0px 0px 10px #8B6BB3
-}
-
-.prep-header {
-  font-family: "Cinzel Decorative", serif;
-  text-align: center;
-  color: #e8c878;
-  font-size: 2rem;
-}
-
-.prep-info {
-  text-align: center;
-  color: #F8F0DF;
-  font-size: 18px;
-}
-
+.prep-container,
 .additional-info-container {
-  /*padding-bottom: 50px;
+  padding-bottom: 20px;
   padding-top: 20px;
-  padding-left: 40px;
-  padding-right: 40px;
-  */
+  padding-left: 15px;
+  padding-right: 15px;
   border: 2px solid #8B6BB3;
   border-radius: 6px;
   box-shadow: 0px 0px 10px #8B6BB3
 }
 
+.prep-header, 
 .additional-header {
   font-family: "Cinzel Decorative", serif;
   text-align: center;
   color: #e8c878;
-  font-size: 2rem;
+  font-size: 2.9rem;
+  margin-bottom: 15px;
 }
 
+.prep-header {
+  font-size: 2.6rem;
+  margin-bottom: 30px;
+}
+
+.prep-info,
 .additional-info {
   text-align: center;
   color: #F8F0DF;
-  font-size: 18px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.6rem;
+  line-height: 36px;
 }
+
+.additional-info {
+  line-height: 42px;
+}
+
+
 .upper-booking-grid {
   display: grid;
   grid-template-rows: repeat(4,1fr);
@@ -122,10 +114,9 @@
 
 .lower-booking-grid {
   display: grid;
-  grid-template-columns: 500px 500px;
- 
+  grid-template-columns: 600px 600px;
   align-self: center;
   gap: 100px;
-  margin-top: 200px;
+  margin-top:100px;
 }
 

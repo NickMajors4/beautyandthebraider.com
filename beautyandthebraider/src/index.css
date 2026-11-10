@@ -1,8 +1,9 @@
 body {
   margin: 0;
   background-color: #130a4d;
-  
-  height: 100vh;
+  min-height: 100vh;
+
+  padding-bottom: 100px;
 }
 
 p {

@@ -1,4 +1,10 @@
 import "./hairstyles.css"
+import boho_Bob from "../assets/bohoBob.png";
+import boho_knotless from "../assets/boho_knotless.png";
+import halfSwitch_halfQw from "../assets/halfSwitch_halfQw.png"
+import large_knotless from "../assets/large_knotless.png"
+import miracle_knots from "../assets/miracle_knots.png"
+import alicia_keys from "../assets/alicia_keys_stitch_braids.jpg"
 
 function Hairstyles () {
   type Hairstyle = {
@@ -8,8 +14,44 @@ function Hairstyles () {
     price: number;
   };
 
-  const hairstyle: Hairstyle = [
-    
+  const hairstyle: Hairstyle[] = [
+    {
+      id: 1,
+      image: boho_Bob,
+      name:"Boho Bob",
+      price: 100
+    },
+    {
+      id: 2,
+      image: boho_knotless,
+      name:"Boho Knotless",
+      price: 100
+    },
+    {
+      id: 3,
+      image: large_knotless,
+      name:"Large Knotless",
+      price: 100
+    },
+    {
+      id: 4,
+      image: miracle_knots,
+      name:"Miracle Knots",
+      price: 100
+    },
+    {
+      id: 5,
+      image: alicia_keys,
+      name:"Small Alicia Keys Stitch Braids",
+      price: 100
+    },
+    {
+      id: 6,
+      image: halfSwitch_halfQw,
+      name:"Half Switch - Half QW",
+      price: 100
+    }
+
   ]
   return (
     <div className="hairstyles-container">

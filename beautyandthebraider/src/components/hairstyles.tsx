@@ -53,15 +53,30 @@ function Hairstyles () {
     }
 
   ]
+
   return (
+
     <div className="hairstyles-container">
+      
       <div className="hairstyles-header">
         HAIRSTYLES
       </div>
 
+      <div className="hairstyle-cards-grid">
+        {
+          hairstyle.map((hair) => (
+            <div key={hair.id} className="hairstyle-cards">
+              <img src={hair.image} alt={hair.name} className="hair.image" />
+              <div className="hair-name">{hair.name}</div>
+              <div className="hair.price">{hair.price}</div>
+            </div>
+          ))
+        }
+      </div>
+
     </div>
 
-  )
+  );
 }
 
 export default Hairstyles

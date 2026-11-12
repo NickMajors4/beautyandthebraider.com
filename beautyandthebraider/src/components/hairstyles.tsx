@@ -66,9 +66,9 @@ function Hairstyles () {
         {
           hairstyle.map((hair) => (
             <div key={hair.id} className="hairstyle-cards">
-              <img src={hair.image} alt={hair.name} className="hair.image" />
+              <img src={hair.image} alt={hair.name} className="hair-image" />
               <div className="hair-name">{hair.name}</div>
-              <div className="hair.price">{hair.price}</div>
+              <div className="hair-price">${hair.price}</div>
             </div>
           ))
         }

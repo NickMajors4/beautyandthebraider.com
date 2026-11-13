@@ -27,12 +27,33 @@
   column-gap: 100px;
   row-gap: 50px;
 }
-.hair-image {
-  height: 500px;
+
+.mirror-pic {
+  position: relative;
   width: 500px;
-  border-radius: 10px;
+  height: 600px;
+}
+
+.hair-image {
+  position: absolute;
+  width: 70%;
+  height: 75%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
   object-fit: cover;
-  object-position:50% 10%;
+  object-position: 50% 20%;
+}
+
+.mirror-frame {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+ 
+  pointer-events: none;
 }
 
 .hair-name {

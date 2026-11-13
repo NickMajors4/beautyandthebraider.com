@@ -5,6 +5,7 @@ import halfSwitch_halfQw from "../assets/halfSwitch_halfQw.png"
 import large_knotless from "../assets/large_knotless.png"
 import miracle_knots from "../assets/miracle_knots.png"
 import alicia_keys from "../assets/alicia_keys_stitch_braids.jpg"
+import mirror_frame from "../assets/mirrorFrame.png"
 
 function Hairstyles () {
   type Hairstyle = {
@@ -66,7 +67,10 @@ function Hairstyles () {
         {
           hairstyle.map((hair) => (
             <div key={hair.id} className="hairstyle-cards">
-              <img src={hair.image} alt={hair.name} className="hair-image" />
+              <div className="mirror-pic">
+                <img src={hair.image} alt={hair.name} className="hair-image" />
+                <img src={mirror_frame} className="mirror-frame"/>
+              </div>
               <div className="hair-name">{hair.name}</div>
               <div className="hair-price">${hair.price}</div>
             </div>

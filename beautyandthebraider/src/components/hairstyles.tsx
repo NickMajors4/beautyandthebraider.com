@@ -5,17 +5,16 @@ import halfSwitch_halfQw from "../assets/halfSwitch_halfQw.png"
 import large_knotless from "../assets/large_knotless.png"
 import miracle_knots from "../assets/miracle_knots.png"
 import alicia_keys from "../assets/alicia_keys_stitch_braids.jpg"
-import mirror_frame from "../assets/mirrorFrame.png"
+//import mirror_frame from "../assets/mirrorFrame.png"
+import type { Hair } from "./booking";
 
-function Hairstyles () {
-  type Hairstyle = {
-    id: number;
-    image: string;
-    name: string;
-    price: number;
-  };
+type HairstylesProps = {
+  setSelectedHairStyle: (hair: Hair) => void;
+};
 
-  const hairstyle: Hairstyle[] = [
+function Hairstyles ({ setSelectedHairStyle }: HairstylesProps) {
+ 
+  const hairstyle: Hair[] = [
     {
       id: 1,
       image: boho_Bob,
@@ -69,10 +68,15 @@ function Hairstyles () {
             <div key={hair.id} className="hairstyle-cards">
               <div className="mirror-pic">
                 <img src={hair.image} alt={hair.name} className="hair-image" />
-                <img src={mirror_frame} className="mirror-frame"/>
               </div>
               <div className="hair-name">{hair.name}</div>
               <div className="hair-price">${hair.price}</div>
+              <button className="book-button" 
+                onClick={
+                  ()=> setSelectedHairStyle(hair)
+                }
+              >Book Now!
+              </button>
             </div>
           ))
         }

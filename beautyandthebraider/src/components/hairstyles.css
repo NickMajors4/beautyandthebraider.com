@@ -20,18 +20,25 @@
   font-size: 2.9rem;
   color: #e8c878;
 }
+
 .hairstyle-cards-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   align-self: center;
-  column-gap: 100px;
-  row-gap: 50px;
+  column-gap: 50px;
+  row-gap: 100px;
+}
+
+.hairstyle-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .mirror-pic {
   position: relative;
   width: 500px;
-  height: 600px;
+  height: 500px;
 }
 
 .hair-image {
@@ -46,24 +53,23 @@
   object-position: 50% 20%;
 }
 
-.mirror-frame {
+/*.mirror-frame {
   position: absolute;
   width: 100%;
   height: 100%;
   top: 0;
   left: 0;
- 
   pointer-events: none;
 }
+*/
 
 .hair-name {
   font-family: "Beau Rivage";
   font-size: 3.7rem;
-  text-align: center;
   font-style: italic;
   font-weight: 600;
   color: #D4AF37;
-  width: 500px;
+  
 }
 
 .hair-price {
@@ -72,5 +78,14 @@
   font-size: 2.5rem;
   font-weight: 600;
   color: #F8F0DF;
-  text-align: center;
+  margin-bottom: 15px;
+}
+
+
+.book-button {
+  border: none;
+  height: 50px;
+  width: 150px;
+  border-radius: 25px;
+  cursor: pointer;
 }

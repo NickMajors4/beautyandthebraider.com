@@ -10,7 +10,8 @@ export type Hair = {
   image: string;
 };
 
-function Booking (){
+
+function Booking () {
   const [selectedHairstyle, setSelectedHairStyle] = useState<Hair | null>(null);
   return (
     <>

@@ -12,7 +12,7 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
   
   return (
     <>
-      {selectedHairStyle?.id === 1 && 
+      {selectedHairStyle && 
         <div>
           {selectedHairStyle.name}
           {selectedHairStyle.price}
@@ -20,13 +20,6 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
             selectedHairStyle?.questions?.map((questions) => (
               <div key={questions.id}> 
                 <p>{questions.question}</p>
-                {
-                  questions.type === "text" ? (
-                    <input type="text" />
-                  ) : (
-                    <input type="radio" />
-                  )
-                }
               </div>
 
             ))

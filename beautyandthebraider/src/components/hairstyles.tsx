@@ -24,8 +24,7 @@ export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
       questions: [
         {
           id: 1,
-          question: "Is this working",
-          type: "text"
+          question: "Is this working"
         }
       ]
     },

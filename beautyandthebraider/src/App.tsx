@@ -3,11 +3,17 @@ import { HomePage } from "./pages/HomePage"
 import {Routes, Route} from 'react-router';
 import { useState } from "react";
 
+
 export type Hair = {
   id: number;
   name: string;
   price: number;
   image: string;
+  questions?: {
+    id: number,
+    question: string,
+    type: "text" | "choice"
+  }[]
 };
 
 

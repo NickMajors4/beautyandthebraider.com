@@ -20,7 +20,14 @@ export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
       id: 1,
       image: boho_Bob,
       name:"Boho Bob",
-      price: 100
+      price: 100 ,
+      questions: [
+        {
+          id: 1,
+          question: "Is this working",
+          type: "text"
+        }
+      ]
     },
     {
       id: 2,

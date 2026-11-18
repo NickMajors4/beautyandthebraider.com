@@ -1,7 +1,7 @@
 import './header.css'
 //import rose3 from '../assets/rose3.png'
 
-function Header () {
+export function Header () {
   return (
     <div className='header-container'>
       <h1 className='header-name'>
@@ -13,5 +13,3 @@ function Header () {
   )
 }
 
-
-export default Header

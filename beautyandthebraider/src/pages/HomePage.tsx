@@ -1,17 +1,22 @@
-import BookingPolicy from "../components/bookingPolicy"
-import DepositPolicy from "../components/depositPolicy"
-import Header from "../components/header"
-import Booking from "../components/booking"
+import { BookingPolicy } from "../components/bookingPolicy"
+import { DepositPolicy } from "../components/depositPolicy"
+import { Header } from "../components/header"
+import type { Hair } from "../App"
+import { Hairstyles } from "../components/hairstyles"
 
-function HomePage () {
+export type HairstylesProps = {
+  setSelectedHairStyle: (hair: Hair) => void;
+};
+
+export function HomePage ({setSelectedHairStyle}: HairstylesProps) {
   return(
     <>
+      <title>BeautyAndTheBraider</title>
       <Header />
       <DepositPolicy />
       <BookingPolicy />
-      <Booking />
+      <Hairstyles setSelectedHairStyle={setSelectedHairStyle}/>
     </>
   )
 }
 
-export default HomePage

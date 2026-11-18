@@ -5,14 +5,15 @@ import halfSwitch_halfQw from "../assets/halfSwitch_halfQw.png"
 import large_knotless from "../assets/large_knotless.png"
 import miracle_knots from "../assets/miracle_knots.png"
 import alicia_keys from "../assets/alicia_keys_stitch_braids.jpg"
+import { Link } from "react-router"
+import type { Hair } from "../App";
 //import mirror_frame from "../assets/mirrorFrame.png"
-import type { Hair } from "./booking";
 
 type HairstylesProps = {
   setSelectedHairStyle: (hair: Hair) => void;
 };
 
-function Hairstyles ({ setSelectedHairStyle }: HairstylesProps) {
+export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
  
   const hairstyle: Hair[] = [
     {
@@ -71,12 +72,14 @@ function Hairstyles ({ setSelectedHairStyle }: HairstylesProps) {
               </div>
               <div className="hair-name">{hair.name}</div>
               <div className="hair-price">${hair.price}</div>
-              <button className="book-button" 
-                onClick={
-                  ()=> setSelectedHairStyle(hair)
-                }
-              >Book Now!
-              </button>
+              <Link to="/booking">
+                <button className="book-button" 
+                  onClick={
+                    ()=> setSelectedHairStyle(hair)
+                  }
+                >Book Now!
+                </button>
+              </Link>
             </div>
           ))
         }
@@ -86,5 +89,3 @@ function Hairstyles ({ setSelectedHairStyle }: HairstylesProps) {
 
   );
 }
-
-export default Hairstyles

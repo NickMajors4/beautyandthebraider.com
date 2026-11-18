@@ -1,5 +1,5 @@
 import './bookingPolicy.css'
-function BookingPolicy () {
+export function BookingPolicy () {
   return (
     <div className='booking-policy-container'>
       
@@ -81,4 +81,3 @@ function BookingPolicy () {
   )
 }
 
-export default BookingPolicy

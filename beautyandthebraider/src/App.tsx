@@ -11,7 +11,8 @@ export type Hair = {
   image: string;
   questions?: {
     id: number,
-    question: string
+    question: string,
+    options: string[]
   }[]
 };
 

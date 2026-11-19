@@ -24,7 +24,8 @@ export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
       questions: [
         {
           id: 1,
-          question: "Is this working"
+          question: "Size",
+          options: ["Large", "Small", "Medium"]
         }
       ]
     },
@@ -37,7 +38,7 @@ export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
     {
       id: 3,
       image: large_knotless,
-      name:"Large Knotless",
+      name:"Knotless",
       price: 100
     },
     {
@@ -49,7 +50,7 @@ export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
     {
       id: 5,
       image: alicia_keys,
-      name:"Small Alicia Keys Stitch Braids",
+      name:"Alicia Keys Stitch Braids",
       price: 100
     },
     {

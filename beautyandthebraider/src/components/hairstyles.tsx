@@ -25,7 +25,7 @@ export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
         {
           id: 1,
           question: "Size",
-          options: ["Large", "Small", "Medium"]
+          options: ["Small","Smedium","Medium","Large"]
         }
       ]
     },
@@ -33,31 +33,66 @@ export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
       id: 2,
       image: boho_knotless,
       name:"Boho Knotless",
-      price: 100
+      price: 100,
+      questions: [
+        {
+          id: 1,
+          question: "Size",
+          options: ["Small","Smedium","Medium","Large"]
+        }
+      ]
     },
     {
       id: 3,
       image: large_knotless,
       name:"Knotless",
-      price: 100
+      price: 100,
+      questions: [
+        {
+          id: 1,
+          question: "Size",
+          options: ["Small","Smedium","Medium","Large"]
+        }
+      ]
     },
     {
       id: 4,
       image: miracle_knots,
       name:"Miracle Knots",
-      price: 100
+      price: 100,
+      questions: [
+        {
+          id: 1,
+          question: "Size",
+          options: ["Small","Smedium","Medium","Large"]
+        }
+      ]
     },
     {
       id: 5,
       image: alicia_keys,
       name:"Alicia Keys Stitch Braids",
-      price: 100
+      price: 100, 
+      questions: [
+        {
+          id: 1,
+          question: "Size",
+          options: ["Small","Smedium","Medium","Large"]
+        }
+      ]
     },
     {
       id: 6,
       image: halfSwitch_halfQw,
       name:"Half Switch - Half QW",
-      price: 100
+      price: 100,
+      questions: [
+        {
+          id: 1,
+          question: "Size",
+          options: ["Small","Smedium","Medium","Large"]
+        }
+      ]
     }
 
   ]

@@ -18,13 +18,14 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
           {selectedHairStyle.price}
           
           {
-            selectedHairStyle?.questions?.map((questions) => (
+            selectedHairStyle?.questions.map((questions) => (
               <div key={questions.id}> 
-                <p>{questions.question}</p>
-                <div>
-                  {questions?.options.map((option) => (
+                <p className="hair-questions">{questions.question}</p>
+                <div className="question-options">
+                  {questions.options.map((option) => (
                     <label key={option}>
                       <input type="radio" name="size_options" value={option} />
+                      {option}
                     </label>
                   ))}
                 </div>

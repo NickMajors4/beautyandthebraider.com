@@ -9,7 +9,7 @@ export type Hair = {
   name: string;
   price: number;
   image: string;
-  questions?: {
+  questions: {
     id: number,
     question: string,
     options: string[]

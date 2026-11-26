@@ -12,7 +12,7 @@ export type Hair = {
   questions: {
     id: number,
     question: string,
-    options: string[]
+    options?: string[],
   }[]
 };
 

@@ -5,20 +5,22 @@ import { useState } from "react";
 
 
 export type Hair = {
-  id: number;
-  name: string;
-  price: number;
-  image: string;
-  questions: {
-    id: number,
-    question: string,
-    options?: string[],
-  }[]
+  id: number,
+  name: string,
+  categoryId: number,
+  image?: string
+};
+
+export type Category = {
+  id: number,
+  name: string,
+  image?: string
 };
 
 
 function App () {
   const [selectedHairStyle, setSelectedHairStyle] = useState<Hair | null>(null);
+  const [selectedCategory, setSelectedCategories] = useState<Hair |null>(null);
   return(
     <Routes>
       <Route index element={<HomePage setSelectedHairStyle={setSelectedHairStyle}/>} />

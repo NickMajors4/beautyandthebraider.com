@@ -1,0 +1,32 @@
+import type { Hair } from "../App";
+
+export const hairstyle: Hair[] = [
+  { id: 1, name: "Boho Bob", categoryId: 1 },
+  { id: 2, name: "Boho Knotless", categoryId: 1 },
+  { id: 3, name: "Miracle Knotless", categoryId: 1 },
+  { id: 4, name: "Bora Bora Knotless", categoryId: 1 },
+  { id: 5, name: "Knotless", categoryId: 2 },
+  { id: 6, name: "Short Knotless w/ Beads", categoryId: 2 },
+  { id: 7, name: "Small Alicia Keys w/ Designs", categoryId: 3 },
+  { id: 8, name: "10-12 Stitch Braids", categoryId: 3 },
+  { id: 9, name: "8 Stitch Braids", categoryId: 3 },
+  { id: 10, name: "Zig-Zag Stitch Braids", categoryId: 3 },
+  { id: 11, name: "Half Head Stitch Braids", categoryId: 3 },
+  { id: 12, name: "4 Braids + Quick-weave", categoryId: 3 },
+  { id: 13, name: "Small Zig-Zag Stitch Braids", categoryId: 3 },
+  { id: 14, name: "Half Stitch, Half Quick Weave", categoryId: 3 },
+  { id: 15, name: "Tribal Braids", categoryId: 4 },
+  { id: 16, name: "Slick Ponytail", categoryId: 5 },
+  { id: 17, name: "Half Up Half Down", categoryId: 5 },
+  { id: 18, name: "Medium Parts", categoryId: 6 },
+  { id: 19, name: "SMedium Parts", categoryId: 6 },
+  { id: 20, name: "Small Parts", categoryId: 6 },
+  { id: 21, name: "Natural Mini Braids", categoryId: 7 },
+  { id: 22, name: "Natural Mini Twists", categoryId: 7 },
+  { id: 23, name: "Kids Knotless", categoryId: 7 },
+  { id: 23, name: "Kids Fulani Braids", categoryId: 7 },
+  { id: 24, name: "Kids Braided Ponytail", categoryId: 7 },
+  { id: 25, name: "Kids Stitch Braids", categoryId: 7 },
+  { id: 26, name: "Kids Two Braided Ponytails", categoryId: 7 },
+  { id: 27, name: "Kids Natural Two Strand Twists", categoryId: 7 }
+]

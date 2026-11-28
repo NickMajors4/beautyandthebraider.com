@@ -14,91 +14,7 @@ type HairstylesProps = {
 };
 
 export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
- 
-  const hairstyle: Hair[] = [
-    {
-      id: 1,
-      image: boho_Bob,
-      name:"Boho Bob",
-      price: 100 ,
-      questions: [
-        {
-          id: 1,
-          question: "Size",
-          options: ["Small","Smedium","Medium","Large"]
-        },
-        {
-          id: 2,
-          question: "Boho Type",
-          options: ["Deep Wave","Loose Wave","Water Wave","Body Wave (+ $15.00)"]
-        },
-        {
-          id: 3,
-          question: "Color",
-          options: [ "1", "1B", "2", "4", "27", "30", "350 (Deep wave only)" ]
-        },
-        {
-          id: 4,
-          question: "Pre-Mixed Color",
-          options: [ "4/27/30 (Deep or Body Wave Only)","27/30/613 (Deep or Body Wave Only)", "4/27 (Deep Wave Only)", "4/30" ]
-        }
-      ]
-    },
-    {
-      id: 2,
-      image: boho_knotless,
-      name:"Boho Knotless",
-      price: 100,
-      questions: [
-        {
-          id: 1,
-          question: "Size",
-          options: ["Small","Smedium","Medium","Large"]
-        }
-      ]
-    },
-    {
-      id: 3,
-      image: miracle_knots,
-      name:"Miracle Knots",
-      price: 100,
-      questions: [
-        {
-          id: 1,
-          question: "Size",
-          options: ["Small","Smedium","Medium","Large"]
-        }
-      ]
-    },
-    {
-      id: 4,
-      image: alicia_keys,
-      name:"Alicia Keys Stitch Braids",
-      price: 100, 
-      questions: [
-        {
-          id: 1,
-          question: "Size",
-          options: ["Small","Smedium","Medium","Large"]
-        }
-      ]
-    },
-    {
-      id: 5,
-      image: halfSwitch_halfQw,
-      name:"Half Switch - Half QW",
-      price: 100,
-      questions: [
-        {
-          id: 1,
-          question: "Size",
-          options: ["Small","Smedium","Medium","Large"]
-        }
-      ]
-    }
-
-  ]
-
+  
   return (
 
     <div className="hairstyles-container">
@@ -118,7 +34,7 @@ export function Hairstyles ({ setSelectedHairStyle }:HairstylesProps) {
               <div className="hair-price">${hair.price}</div>
               <Link to="/booking">
                 <button className="book-button" 
-                  onClick={
+                  onClick={ 
                     ()=> setSelectedHairStyle(hair)
                   }
                 >Book Now!

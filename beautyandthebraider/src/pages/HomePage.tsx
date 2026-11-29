@@ -15,7 +15,7 @@ export function HomePage ({setSelectedCategories}: CategoryProps) {
       <Header />
       <DepositPolicy />
       <BookingPolicy />
-      <HairCategories setSelectedCategories={setSelectedCategories}/>
+      <HairCategories setSelectedCategories={setSelectedCategories} />
     </>
   )
 }

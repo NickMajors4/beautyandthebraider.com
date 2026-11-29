@@ -9,6 +9,7 @@ export function HairCategories ({setSelectedCategories}:CategoryProps) {
         HAIRSTYLES
       </div>
       <div className="hairstyle-cards-grid">
+
         {
           categories.map((category) => (
             <div key={category.id} className="hairstyle-cards">
@@ -24,6 +25,7 @@ export function HairCategories ({setSelectedCategories}:CategoryProps) {
             </div>
           ))
         }
+        
       </div>
     </div>
   );

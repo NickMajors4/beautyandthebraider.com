@@ -25,7 +25,11 @@ function App () {
   return(
     <Routes>
       <Route index element={<HomePage setSelectedCategories={setSelectedCategories}/>} />
-      <Route path="hairpage" element={<HairstylePage selectedCategory={selectedCategory}/>} />
+      <Route path="hairpage" element={<HairstylePage 
+        setSelectedHairStyle={setSelectedHairStyle}
+        selectedCategory={selectedCategory}
+        />}
+      />
       <Route path="booking" element={<BookingPage selectedHairStyle={selectedHairStyle}/>} />
     </Routes>
   )

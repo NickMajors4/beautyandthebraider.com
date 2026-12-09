@@ -1,8 +1,70 @@
 import type { Hair } from "../App";
 
 export const hairstyle: Hair[] = [
-  { id: 1, name: "Boho Bob", categoryId: 1 },
-  { id: 2, name: "Boho Knotless", categoryId: 1 },
+  { 
+    id: 1, 
+    name: "Boho Bob", 
+    categoryId: 1,
+    questions: [
+      {
+        id: 1,
+        question: "Select Size:",
+        options: ["Smedium", "Medium", "Large"]
+      },
+      {
+        id: 2,
+        question: "Select Curl Pattern:",
+        options: ["Body Wave Boho(+ $15.00)", "Deep Wave Boho", "Loose Wave Boho", "Water Wave Boho"]
+      },
+      {
+        id: 3,
+        question: "Select Color (Select Mixed Colors to see mixed color options):",
+        options: ["Color 1", "Color 1B", "Color 2", "Color 4", "Color 27", "Color 30", "Color 350 (deep wave only)", "Mixed Color"]
+      },
+      {
+        id: 4,
+        question: "Extra bundles (optional):",
+        options: ["1 Extra Boho Bundle (+ $70.00)", "2 Extra Boho Bundle (+ $135.00)"]
+      }
+    ]
+  },
+  { id: 2, 
+    name: "Boho Knotless", 
+    categoryId: 1,
+    questions: [
+      {
+        id: 1,
+        question: "Select Size:",
+        options: ["Small", "Smedium", "Medium", "Large"]
+      },
+      {
+        id: 2,
+        question: "Select Length:",
+        options: ["Mid-Back (default Length)", "Waist Length (+ $25.00)", "Butt Length (+ $40.00)", "Thigh Length (+ $80.00)", "Knee Length (+ $130.00)"]
+      },
+      {
+        id: 3,
+        question: "Select Curl Pattern:",
+        options: ["Body Wave Boho(+ $15.00)", "Deep Wave Boho", "Loose Wave Boho", "Water Wave Boho", "Wet And Wavy Boho (Colors 1B And 4)"]
+      },
+      {
+        id: 4,
+        question: "Select Color (Select Mixed Colors to see mixed color options):",
+        options: ["Color 1", "Color 1B", "Color 2", "Color 4", "Color 27", "Color 30", "Color 350 (deep wave only)", "Mixed Color"]
+      },
+      {
+        id:5,
+        question: "Curly Ends (Optional):",
+        options: ["Curly Ends (+ $5.00)", "French Curls (+ $35.00)"]
+      }
+      ,
+      {
+        id: 6,
+        question: "Extra bundles (optional):",
+        options: ["1 Extra Boho Bundle (+ $70.00)", "2 Extra Boho Bundle (+ $135.00)"]
+      }
+    ]
+  },
   { id: 3, name: "Miracle Knotless", categoryId: 1 },
   { id: 4, name: "Bora Bora Knotless", categoryId: 1 },
   { id: 5, name: "Knotless", categoryId: 2 },

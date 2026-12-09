@@ -9,6 +9,7 @@ export type Hair = {
   id: number,
   name: string,
   categoryId: number,
+  questions: Question[],
   image?: string
 };
 
@@ -17,6 +18,12 @@ export type Category = {
   name: string,
   image?: string
 };
+
+export type Question = {
+  id: number,
+  question: string,
+  options: string[]
+}
 
 
 function App () {

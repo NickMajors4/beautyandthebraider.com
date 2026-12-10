@@ -1,8 +1,6 @@
 import "./hairstyles.css"
 import { hairstyle } from "../data/hairstyleData";
-import { categories } from "../data/categoryData";
 import { Link } from "react-router"
-import type { Hair } from "../App";
 import type { HairstylePageProps } from "../pages/HairstylePage";
 //import mirror_frame from "../assets/mirrorFrame.png"
 

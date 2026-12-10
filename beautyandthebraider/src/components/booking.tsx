@@ -15,9 +15,10 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
       {/* Whichever hairstyle is selected render this div*/}
       {selectedHairStyle && 
         <div>
-          {selectedHairStyle.name}
-          {selectedHairStyle.price}
-
+          <div className="hair-header">
+            {selectedHairStyle.name}
+            {selectedHairStyle.descr}
+          </div>
           {/* 
             For each element in the question object
             display a question and options
@@ -35,9 +36,7 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
                   ))}
                 </div>
               </div>
-              
             ))
-            
           }
         </div>
       }

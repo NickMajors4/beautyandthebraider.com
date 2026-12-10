@@ -8,6 +8,7 @@ import { HairstylePage } from "./pages/HairstylePage";
 export type Hair = {
   id: number,
   name: string,
+  descr: string,
   categoryId: number,
   questions: Question[],
   image?: string

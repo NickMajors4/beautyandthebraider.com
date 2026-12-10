@@ -15,9 +15,9 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
       {/* Whichever hairstyle is selected render this div*/}
       {selectedHairStyle && 
         <div>
-          <div className="hair-header">
-            {selectedHairStyle.name}
-            {selectedHairStyle.descr}
+          <div className="hair-card-container">
+            <p>{selectedHairStyle.name}</p>
+            <p>{selectedHairStyle.descr}</p>
           </div>
           {/* 
             For each element in the question object
@@ -30,7 +30,7 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
                 <div className="question-options">
                   {questions.options?.map((option) => (
                     <label key={option}>
-                      <input type="radio" name="size_options" value={option} />
+                      <input type="radio" name={String(questions.id)} value={option} />
                       {option}
                     </label>
                   ))}

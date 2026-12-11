@@ -9,6 +9,7 @@ export type Hair = {
   id: number,
   name: string,
   descr: string,
+  price: number,
   categoryId: number,
   questions: Question[],
   image?: string

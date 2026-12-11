@@ -9,6 +9,7 @@ type BookingProps = {
 };
 
 export function Booking ({ selectedHairStyle }:BookingProps) {
+  let price = selectedHairStyle?.price;
   
   return (
     <> 
@@ -17,6 +18,7 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
         <div>
           <div className="hair-card-container">
             <p>{selectedHairStyle.name}</p>
+            <p>Base Price: ${price}</p>
             <p>{selectedHairStyle.descr}</p>
           </div>
           {/* 
@@ -30,7 +32,12 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
                 <div className="question-options">
                   {questions.options?.map((option) => (
                     <label key={option}>
-                      <input type="radio" name={String(questions.id)} value={option} />
+                      <input 
+                        type="radio" 
+                        name={String(questions.id)} 
+                        value={option} 
+
+                      />
                       {option}
                     </label>
                   ))}

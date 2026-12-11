@@ -11,6 +11,7 @@ export const hairstyle: Hair[] = [
       There is no price difference.
     `,
     categoryId: 1,
+    price: 225, 
     questions: [
       {
         id: 1,
@@ -43,6 +44,7 @@ export const hairstyle: Hair[] = [
       There is no price difference.
     `,
     categoryId: 1,
+    price: 230,
     questions: [
       {
         id: 1,
@@ -89,6 +91,7 @@ export const hairstyle: Hair[] = [
       - Your natural hair will be braided with Human Hair bundles braided in.
     `,
     categoryId: 1, 
+    price: 145,
     questions: [
       {
         id: 1,
@@ -127,6 +130,7 @@ export const hairstyle: Hair[] = [
     name: "Bora Bora Knotless",
     descr: `Hair is included in the colors listed. The sizing for this style is Smedium`, 
     categoryId: 1,
+    price: 575,
     questions: [
       {
         id: 1,
@@ -169,6 +173,7 @@ export const hairstyle: Hair[] = [
       There is no price difference.
     `,
     categoryId: 2,
+    price: 180,
     questions: [
       {
         id: 1,
@@ -212,6 +217,7 @@ export const hairstyle: Hair[] = [
       You must bring the beads of your choice for this style, 3 Large Packs.
     `,
     categoryId: 2,
+    price: 200,
     questions: [
       {
         id: 1,
@@ -254,6 +260,7 @@ export const hairstyle: Hair[] = [
       There is no price difference.
     `,
     categoryId: 3,
+    price: 235,
     questions: [
       {
         id: 1,
@@ -296,6 +303,7 @@ export const hairstyle: Hair[] = [
       There is no price difference.
     `,
     categoryId: 3,
+    price: 155,
     questions: [
       {
         id: 1,
@@ -338,6 +346,7 @@ export const hairstyle: Hair[] = [
       There is no price difference.
     `,
     categoryId: 3,
+    price: 120,
     questions: [
       {
         id: 1,
@@ -380,6 +389,7 @@ export const hairstyle: Hair[] = [
       There is no price difference.
     `,
     categoryId: 3,
+    price: 210,
     questions: [
       {
         id: 1,
@@ -418,6 +428,7 @@ export const hairstyle: Hair[] = [
     name: "Half Head Stitch Braids", 
     descr: "This style includes the stitch braid design of your choice at the top with your natural hair & a braid down in the back.",
     categoryId: 3,
+    price: 85,
     questions: [
       {
         id: 1,
@@ -456,6 +467,7 @@ export const hairstyle: Hair[] = [
     name: "4 Braids + Quick-weave",
     descr: "Hair is not included for this style. You'll need to bring 3 bundles for the QW in the back.", 
     categoryId: 3,
+    price: 125,
     questions: [
       {
         id: 1,
@@ -498,6 +510,7 @@ export const hairstyle: Hair[] = [
       You'll need to bring 3 bundles of your choice for the QW in the back
     `,
     categoryId: 3,
+    price: 170,
     questions: [
       {
         id: 1,
@@ -540,6 +553,7 @@ export const hairstyle: Hair[] = [
       There is no price difference.
     `,
     categoryId: 4,
+    price:255,
     questions: [
       {
         id: 1,
@@ -582,6 +596,7 @@ export const hairstyle: Hair[] = [
       You'll need 2 bundles of Organique or the bundles of your choice.
     `,
     categoryId: 5,
+    price: 85,
     questions: [
       {
         id: 1,
@@ -624,6 +639,7 @@ export const hairstyle: Hair[] = [
       You'll need 3-4 bundles of Organique or the bundles of your choice.
     `,
     categoryId: 5,
+    price: 100,
     questions: [
       {
         id: 1,
@@ -662,6 +678,7 @@ export const hairstyle: Hair[] = [
     name: "Medium Parts",
     descr: "", 
     categoryId: 6,
+    price: 70,
     questions: [
       {
         id: 1,
@@ -700,6 +717,7 @@ export const hairstyle: Hair[] = [
     name: "SMedium Parts", 
     descr: "hey",
     categoryId: 6,
+    price: 85,
     questions: [
       {
         id: 1,
@@ -738,6 +756,7 @@ export const hairstyle: Hair[] = [
     name: "Small Parts", 
     descr: "hey",
     categoryId: 6,
+    price: 100,
     questions: [
       {
         id: 1,
@@ -779,6 +798,7 @@ export const hairstyle: Hair[] = [
       This protective style is done using your natural hair with NO braiding hair added. This style is great for clients who want a lightweight, soft, versatile look with no additional hair added.
     `,
     categoryId: 7,
+    price: 150,
     questions: [
       {
         id: 1,
@@ -820,6 +840,7 @@ export const hairstyle: Hair[] = [
       This protective style is done using your natural hair with NO braiding hair added. This style is great for clients who want a lightweight, soft, versatile look with no additional hair added.
     `, 
     categoryId: 7,
+    price: 150,
     questions: [
       {
         id: 1,
@@ -858,6 +879,7 @@ export const hairstyle: Hair[] = [
     name: "Kids Knotless", 
     descr: "hey",
     categoryId: 7, 
+    price: 90,
     questions: [
       {
         id: 1,
@@ -896,6 +918,7 @@ export const hairstyle: Hair[] = [
     name: "Kids Fulani Braids", 
     descr: "hey",
     categoryId: 7,
+    price: 100,
     questions: [
       {
         id: 1,
@@ -934,6 +957,7 @@ export const hairstyle: Hair[] = [
     name: "Kids Braided Ponytail", 
     descr: "hey",
     categoryId: 7,
+    price: 60,
     questions: [
       {
         id: 1,
@@ -966,12 +990,13 @@ export const hairstyle: Hair[] = [
         options: ["1 Extra Boho Bundle (+ $70.00)", "2 Extra Boho Bundle (+ $135.00)"]
       }
     ]
-   },
+  },
   { 
     id: 25, 
     name: "Kids Stitch Braids", 
     descr: "hey",
     categoryId: 7,
+    price: 60,
     questions: [
       {
         id: 1,
@@ -1004,12 +1029,13 @@ export const hairstyle: Hair[] = [
         options: ["1 Extra Boho Bundle (+ $70.00)", "2 Extra Boho Bundle (+ $135.00)"]
       }
     ]
-   },
+  },
   { 
     id: 26, 
     name: "Kids Two Braided Ponytails", 
     descr: "hey",
     categoryId: 7,
+    price: 80,
     questions: [
       {
         id: 1,
@@ -1048,6 +1074,7 @@ export const hairstyle: Hair[] = [
     name: "Kids Natural Two Strand Twists", 
     descr: "hey",
     categoryId: 7,
+    price: 75,
     questions: [
       {
         id: 1,
@@ -1080,5 +1107,5 @@ export const hairstyle: Hair[] = [
         options: ["1 Extra Boho Bundle (+ $70.00)", "2 Extra Boho Bundle (+ $135.00)"]
       }
     ]
-   }
+  }
 ]

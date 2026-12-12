@@ -2,14 +2,20 @@
 import type { Hair } from "../App";
 import "./booking.css"
 import "./hairstyles"
+import type { BookingPageProps } from "../pages/BookingPage";
 
-
-type BookingProps = {
-  selectedHairStyle:Hair|null;
-};
-
-export function Booking ({ selectedHairStyle }:BookingProps) {
-  let price = selectedHairStyle?.price;
+export function Booking ({ 
+  selectedHairStyle,
+  answers,
+  setAnswers
+}:BookingPageProps) {
+  const originalPrice = selectedHairStyle?.price;
+  let finalPrice = selectedHairStyle?.price ?? 0;
+  selectedHairStyle?.questions?.forEach((question) => {
+    const answer = answers[question.id];
+    finalPrice += question.priceAdjustments?.[answer] ?? 0; 
+  }
+  )
   
   return (
     <> 
@@ -18,7 +24,7 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
         <div>
           <div className="hair-card-container">
             <p>{selectedHairStyle.name}</p>
-            <p>Base Price: ${price}</p>
+            <p>Base Price: ${originalPrice}</p>
             <p>{selectedHairStyle.descr}</p>
           </div>
           {/* 
@@ -26,17 +32,17 @@ export function Booking ({ selectedHairStyle }:BookingProps) {
             display a question and options
           */}
           {
-            selectedHairStyle?.questions.map((questions) => (
+            selectedHairStyle?.questions?.map((questions) => (
               <div key={questions.id}> 
                 <p className="hair-questions">{questions.question}</p>
                 <div className="question-options">
-                  {questions.options?.map((option) => (
+                  {
+                  questions.options?.map((option) => (
                     <label key={option}>
                       <input 
                         type="radio" 
                         name={String(questions.id)} 
                         value={option} 
-
                       />
                       {option}
                     </label>

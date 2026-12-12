@@ -10,8 +10,9 @@ export type Hair = {
   name: string,
   descr: string,
   price: number,
+  duration: number,
   categoryId: number,
-  questions: Question[],
+  questions?: Question[],
   image?: string
 };
 
@@ -25,12 +26,15 @@ export type Question = {
   id: number,
   question: string,
   options: string[]
+  priceAdjustments?: Record<string,number>
+  timeAdjustments?: Record<string,number>
 }
 
 
 function App () {
   const [selectedHairStyle, setSelectedHairStyle] = useState<Hair | null>(null);
   const [selectedCategory, setSelectedCategories] = useState<Category |null>(null);
+  const [answers, setAnswers] = useState <Record<number, string>>({});
   return(
     <Routes>
       <Route index element={<HomePage setSelectedCategories={setSelectedCategories}/>} />
@@ -39,7 +43,12 @@ function App () {
         selectedCategory={selectedCategory}
         />}
       />
-      <Route path="booking" element={<BookingPage selectedHairStyle={selectedHairStyle}/>} />
+      <Route path="booking" element={<BookingPage 
+        selectedHairStyle = {selectedHairStyle}
+        answers = {answers}
+        setAnswers = {setAnswers}
+        />} 
+      />
     </Routes>
   )
 }

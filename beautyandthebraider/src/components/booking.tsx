@@ -1,23 +1,15 @@
-
-import type { Hair } from "../App";
 import "./booking.css"
 import "./hairstyles"
 import type { BookingPageProps } from "../pages/BookingPage";
 import { Link } from "react-router";
-
+import { FormatTimes } from "./times";
 export function Booking ({ 
   selectedHairStyle,
   answers,
-  setAnswers
+  setAnswers,
+  totalPrice,
+  totalTime
 }:BookingPageProps) {
-  const originalPrice = selectedHairStyle?.price;
-  let finalPrice = selectedHairStyle?.price ?? 0;
-  selectedHairStyle?.questions?.forEach((question) => {
-    const answer = answers[question.id];
-    finalPrice += question.priceAdjustments?.[answer] ?? 0; 
-  }
-  )
-  
   return (
     <> 
       {/* Whichever hairstyle is selected render this div*/}
@@ -25,7 +17,9 @@ export function Booking ({
         <div>
           <div className="hair-card-container">
             <p>{selectedHairStyle.name}</p>
-            <p>Base Price: ${originalPrice}</p>
+            <p>Base Price: ${selectedHairStyle.price}</p>
+            <p>Appointment Length: {FormatTimes(selectedHairStyle.duration)}</p>
+            <p></p>
             <p>{selectedHairStyle.descr}</p>
           </div>
           {/* 
@@ -33,7 +27,7 @@ export function Booking ({
             display a question and options
           */}
           {
-            selectedHairStyle?.questions?.map((questions) => (
+            selectedHairStyle.questions?.map((questions) => (
               <div key={questions.id}> 
                 <p className="hair-questions">{questions.question}</p>
                 <div className="question-options">
@@ -57,9 +51,10 @@ export function Booking ({
               </div>
             ))
           }
-          <div className="total-price">Your current total: ${finalPrice}</div>
+          <div className="total-price">Your Current Total: ${totalPrice}</div>
+          <div className="total-time">Your Current Appointment Length: {FormatTimes(totalTime)}</div>
           <Link to="appointment">
-            <button>Schedule Appointment Now!</button>
+            Schedule Appointment Now!
           </Link>
         </div>
       }

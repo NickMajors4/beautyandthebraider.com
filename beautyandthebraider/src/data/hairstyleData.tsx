@@ -76,8 +76,7 @@ export const hairstyle: Hair[] = [
           "Smedium": 55,
           "Medium": 20
         },
-        timeAdjustments: {
-          "Small": 180,
+        timeAdjustments: { 
           "Smedium": 90,
           "Medium": 30
         }

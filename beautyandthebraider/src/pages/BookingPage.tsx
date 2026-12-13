@@ -2,16 +2,20 @@ import { Booking } from '../components/booking'
 import type { Hair } from '../App';
 
 export type BookingPageProps = {
-  selectedHairStyle:Hair | null;
+  selectedHairStyle: Hair;
   answers: Record<number, string>
   setAnswers : React.Dispatch<React.SetStateAction<Record<number,string>>>;
+  totalPrice : number,
+  totalTime : number
 };
 
 
 export function BookingPage ({
   selectedHairStyle,
   answers,
-  setAnswers
+  setAnswers,
+  totalPrice,
+  totalTime
   
 }: BookingPageProps) {
   return(
@@ -21,6 +25,8 @@ export function BookingPage ({
         selectedHairStyle={selectedHairStyle}
         answers={answers}
         setAnswers={setAnswers}
+        totalPrice={totalPrice}
+        totalTime={totalTime}
       />
     </>
   )

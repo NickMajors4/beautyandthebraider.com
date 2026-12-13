@@ -3,6 +3,7 @@ import type { Hair } from "../App";
 import "./booking.css"
 import "./hairstyles"
 import type { BookingPageProps } from "../pages/BookingPage";
+import { Link } from "react-router";
 
 export function Booking ({ 
   selectedHairStyle,
@@ -43,6 +44,11 @@ export function Booking ({
                         type="radio" 
                         name={String(questions.id)} 
                         value={option} 
+                        checked={answers[questions.id] === option}
+                        onChange={() => setAnswers(prev => ({
+                          ...prev,
+                          [questions.id]:option
+                        }))}
                       />
                       {option}
                     </label>
@@ -51,6 +57,10 @@ export function Booking ({
               </div>
             ))
           }
+          <div className="total-price">Your current total: ${finalPrice}</div>
+          <Link to="appointment">
+            <button>Schedule Appointment Now!</button>
+          </Link>
         </div>
       }
     </>

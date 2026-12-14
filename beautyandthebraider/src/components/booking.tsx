@@ -2,7 +2,7 @@ import "./booking.css"
 import "./hairstyles"
 import type { BookingPageProps } from "../pages/BookingPage";
 import { Link } from "react-router";
-import { FormatTimes } from "./times";
+import { FormatTimes } from "./formatTimes";
 export function Booking ({ 
   selectedHairStyle,
   answers,
@@ -53,7 +53,7 @@ export function Booking ({
           }
           <div className="total-price">Your Current Total: ${totalPrice}</div>
           <div className="total-time">Your Current Appointment Length: {FormatTimes(totalTime)}</div>
-          <Link to="appointment">
+          <Link to="/appointment">
             Schedule Appointment Now!
           </Link>
         </div>

@@ -3,7 +3,7 @@ import { HomePage } from "./pages/HomePage"
 import {Routes, Route, Navigate} from 'react-router';
 import { useState } from "react";
 import { HairstylePage } from "./pages/HairstylePage";
-
+import { AppointmentPage } from "./pages/AppointmentPage";
 
 export type Hair = {
   id: number,
@@ -67,6 +67,7 @@ function App () {
           <Navigate to="/hairpage" replace />
         )} 
       />
+      <Route path="appointment" element={<AppointmentPage />} />
     </Routes>
   )
 

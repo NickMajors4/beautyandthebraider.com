@@ -2,7 +2,6 @@ import "./booking.css"
 import "./hairstyles"
 import type { BookingPageProps } from "../pages/BookingPage";
 import { Link } from "react-router";
-import { FormatTimes } from "./formatTimes";
 export function Booking ({ 
   selectedHairStyle,
   answers,
@@ -10,6 +9,13 @@ export function Booking ({
   totalPrice,
   totalTime
 }:BookingPageProps) {
+
+  function FormatTimes (minutes: number) {
+    const hour = Math.floor(minutes/60);
+    const mins = minutes % 60;
+    const displayMinutes = mins === 0 ? "" : `${mins} minutes`
+    return `${hour} hours ${displayMinutes}`   
+  }
   return (
     <> 
       {/* Whichever hairstyle is selected render this div*/}

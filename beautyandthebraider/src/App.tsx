@@ -35,14 +35,18 @@ function App () {
   const [selectedHairStyle, setSelectedHairStyle] = useState<Hair | null>(null);
   const [selectedCategory, setSelectedCategories] = useState<Category |null>(null);
   const [answers, setAnswers] = useState <Record<number, string>>({});
+
   let totalPrice = selectedHairStyle?.price ?? 0;
   let totalTime = selectedHairStyle?.duration ?? 0;
   selectedHairStyle?.questions?.forEach((question) => {
     const answer = answers[question.id];
     totalPrice += question.priceAdjustments?.[answer] ?? 0; 
     totalTime += question.timeAdjustments?.[answer] ?? 0;
-  }
-  )
+  })
+
+  const [selectedDate, setSelectedDate] = useState<Date | undefined>();
+
+ 
   return(
     <Routes>
       <Route index element={<HomePage setSelectedCategories={setSelectedCategories}/>} />
@@ -67,7 +71,13 @@ function App () {
           <Navigate to="/hairpage" replace />
         )} 
       />
-      <Route path="appointment" element={<AppointmentPage />} />
+      <Route path="appointment" element={
+        <AppointmentPage 
+          setSelectedDate={setSelectedDate}
+          selectedDate={selectedDate}
+        />
+        } 
+      />
     </Routes>
   )
 

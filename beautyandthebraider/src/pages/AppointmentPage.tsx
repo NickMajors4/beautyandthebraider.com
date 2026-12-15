@@ -15,7 +15,6 @@ export function AppointmentPage ({setSelectedDate, selectedDate, setSelectedTime
       <BookingCalendar 
         setSelectedDate={setSelectedDate}
         selectedDate={selectedDate}
-        selectedTime={selectedTime}
       />
       <DisplayTimes 
         selectedDate={selectedDate}

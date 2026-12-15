@@ -5,9 +5,8 @@ import "./bookingCalendar.css"
 type BookingCalendarProps = {
   selectedDate: Date | undefined;
   setSelectedDate: (date:Date | undefined) => void;
-  selectedTime: number | undefined;
 }
-export function BookingCalendar({setSelectedDate, selectedDate,selectedTime}: BookingCalendarProps) {
+export function BookingCalendar({setSelectedDate, selectedDate}: BookingCalendarProps) {
 
   const footer = !selectedDate ? "Please select a Date" : 
   <p>

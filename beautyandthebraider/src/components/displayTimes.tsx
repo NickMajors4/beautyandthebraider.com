@@ -1,8 +1,12 @@
+import type { AppointmentPageProps } from "../pages/AppointmentPage";
+
 type DisplayTimesProps = {
   selectedDate: Date | undefined;
+  setSelectedTime: (time:number | undefined) => void;
+  selectedTime: number | undefined;
 }
 
-export function DisplayTimes ({selectedDate}) {
+export function DisplayTimes ({selectedDate, setSelectedTime, selectedTime}:DisplayTimesProps) {
   function timesFormatted (minutes: number) {
     const hour = Math.floor(minutes/60);
     const mins = minutes % 60;
@@ -20,15 +24,30 @@ export function DisplayTimes ({selectedDate}) {
     times.push(i);
   }
   
+  const userChoice = !selectedTime ? "Please select a time" : 
+  <p>
+    You selected: {selectedTime}
+  </p>
+
   return (
     <div>
       {selectedDate &&
-        times.map((time) => (
-          <button key={time} className="display-times">
-            {timesFormatted(time)}
-          </button>
-        ))
+        <>
+          <p>{userChoice}</p>
+          {
+            times.map((time) => (
+              <button 
+                key={time} 
+                className="display-times"
+                onClick={() => setSelectedTime(time)}
+              >
+                {timesFormatted(time)}
+              </button>
+            ))
+          }
+        </>
       } 
+      
     </div>
   )
 }

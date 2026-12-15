@@ -43,7 +43,7 @@ function App () {
     totalPrice += question.priceAdjustments?.[answer] ?? 0; 
     totalTime += question.timeAdjustments?.[answer] ?? 0;
   })
-
+  const [selectedTime, setSelectedTime] = useState<number | undefined>();
   const [selectedDate, setSelectedDate] = useState<Date | undefined>();
 
  
@@ -75,6 +75,8 @@ function App () {
         <AppointmentPage 
           setSelectedDate={setSelectedDate}
           selectedDate={selectedDate}
+          setSelectedTime={setSelectedTime}
+          selectedTime={selectedTime}
         />
         } 
       />

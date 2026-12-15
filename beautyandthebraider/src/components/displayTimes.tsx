@@ -1,4 +1,8 @@
-export function DisplayTimes () {
+type DisplayTimesProps = {
+  selectedDate: Date | undefined;
+}
+
+export function DisplayTimes ({selectedDate}) {
   function timesFormatted (minutes: number) {
     const hour = Math.floor(minutes/60);
     const mins = minutes % 60;
@@ -18,7 +22,7 @@ export function DisplayTimes () {
   
   return (
     <div>
-      {
+      {selectedDate &&
         times.map((time) => (
           <button key={time} className="display-times">
             {timesFormatted(time)}

@@ -1,5 +1,3 @@
-import type { AppointmentPageProps } from "../pages/AppointmentPage";
-
 type DisplayTimesProps = {
   selectedDate: Date | undefined;
   setSelectedTime: (time:number | undefined) => void;
@@ -26,7 +24,7 @@ export function DisplayTimes ({selectedDate, setSelectedTime, selectedTime}:Disp
   
   const userChoice = !selectedTime ? "Please select a time" : 
   <p>
-    You selected: {selectedTime}
+    You selected: {timesFormatted(selectedTime)}
   </p>
 
   return (

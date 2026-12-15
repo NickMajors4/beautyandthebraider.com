@@ -20,6 +20,7 @@ export function AppointmentPage ({setSelectedDate, selectedDate, setSelectedTime
       <DisplayTimes 
         selectedDate={selectedDate}
         setSelectedTime={setSelectedTime}
+        selectedTime={selectedTime}
       />
     </>
   )
